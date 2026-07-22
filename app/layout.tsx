@@ -1,7 +1,11 @@
 import type { Metadata } from "next";
-import { Roboto } from "next/font/google";
+import { Roboto, Geist } from "next/font/google";
+import Footer from "@/components/Footer";
 import Nav from "@/components/Nav";
 import "./globals.css";
+import { cn } from "@/lib/utils";
+
+const geist = Geist({subsets:['latin'],variable:'--font-sans'});
 
 const roboto = Roboto({
   variable: "--font-roboto",
@@ -22,12 +26,13 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${roboto.variable} h-full antialiased overflow-x-hidden `}
+      className={cn("h-full", "antialiased", "overflow-x-hidden", roboto.variable, "font-sans", geist.variable)}
     >
       <body className="min-h-full flex flex-col">
         <Nav/>
         {children}
-        footer
+        
+        <Footer/>
         </body>
     </html>
   );

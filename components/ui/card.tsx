@@ -6,9 +6,9 @@ export default function Card({image, Title,cart,desc,price}:{
   price:string
 }){
 return(
-  <div className="flex flex-col items-center gap-4 bg-emerald-300/10 backdrop-blur rounded-2xl ">
+  <div className="flex flex-col items-center gap-6 bg-black/10 backdrop-blur  rounded-2xl ">
     <div>
-      <img className={` rounded-t-2xl`}
+      <img className={`w-96 h-86 rounded-t-2xl`}
        src={image} />
     </div>
     <div>
